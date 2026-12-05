@@ -1,0 +1,47 @@
+# Python and notebook runtime
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.jupyter/
+.ipython/
+.matplotlib/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.pgpass
+pgpass.conf
+
+# Licensed data and derived research panels
+/data/raw/**
+/data/raw-old/**
+/data/universe.csv
+/data/universe_membership.parquet
+/data/universe_membership.parquet.lock
+/data/processed/**
+**/raw/ibes/
+**/raw/optionmetrics/
+**/raw/crsp/
+**/processed/
+
+# Generated research outputs; keep the small setup reproducibility records
+/outputs/**
+**/shared/data_audits/
+**/comparisons/
+!/outputs/shared/
+!/outputs/shared/configs/
+!/outputs/shared/configs/config.json
+!/outputs/shared/configs/environment.json
+!/outputs/shared/configs/requirements-resolved.txt
+
+# Model artifacts and local logs
+*.pt
+*.pth
+*.ckpt
+*.log
+.DS_Store
+Thumbs.db

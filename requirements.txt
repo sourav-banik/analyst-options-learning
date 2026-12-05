@@ -1,0 +1,15 @@
+torch
+pandas
+numpy
+pyarrow
+scikit-learn
+scipy
+matplotlib
+seaborn
+wrds
+python-dotenv
+filelock
+
+ipykernel
+
+# Optional later: captum, xgboost, gymnasium
